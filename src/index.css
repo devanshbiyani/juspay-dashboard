@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --black-10: rgba(28, 28, 28, 0.1);
+  --black-20: rgba(28, 28, 28, 0.2);
+  --black-40: rgba(28, 28, 28, 0.4);
+  --black-50: rgba(28, 28, 28, 0.05);
+
+  --blue-prime: rgba(227, 245, 255, 1);
+  --blue-light: rgba(247, 249, 251, 1);
+  --purple-light: rgba(229, 236, 246, 1);
+  
+  --font-inter: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-inter);
+  background-color: #ffffff;
+  color: #1c1c1c;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--black-20);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--black-40);
+}
